@@ -17,7 +17,7 @@ The current process involves:
 This application hopes to achieve the following:
  - Register users in the application.
  - Allow users to create requests for funding
- - Send email notifications to the managers/ supervisors to approve/decline requests
+ - Send email and slack notifications to the managers/ supervisors to approve/decline requests
  - Once a request is approved by manager, send an email notification to the accounts department to release funds/ decline the request
  - Once approved by accounts, the funds are sent through mobile money to the user or received in cash.
  - Lastly, account for the money spent by uploading receipts.
